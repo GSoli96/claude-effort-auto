@@ -1,0 +1,10 @@
+{
+  "name": "effort-auto",
+  "version": "0.1.0",
+  "description": "Automatically sets Claude Code's reasoning effort for each prompt: low for simple questions, higher for complex tasks.",
+  "author": { "name": "GSoli96" },
+  "homepage": "https://github.com/GSoli96/claude-effort-auto",
+  "repository": "https://github.com/GSoli96/claude-effort-auto",
+  "license": "MIT",
+  "keywords": ["effort", "thinking", "cost", "automation", "hooks"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "claude-effort-auto",
+  "owner": { "name": "GSoli96" },
+  "plugins": [
+    {
+      "name": "effort-auto",
+      "source": "./",
+      "description": "Automatically sets Claude Code's reasoning effort for each prompt."
+    }
+  ]
+}
